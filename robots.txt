@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mayukhmukherjee2-rgb.github.io/sitemap.xml
